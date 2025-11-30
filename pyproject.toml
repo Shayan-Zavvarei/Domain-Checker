@@ -1,0 +1,40 @@
+[build-system]
+requires = ["setuptools>=61.0", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "pydomain_checker"
+version = "0.1.0"
+description = "Check domain availability using DNS and WHOIS"
+readme = "README.md"
+requires-python = ">=3.7"
+authors = [
+    {name = "Shayan Zavvarei", email = "your.email@example.com"}
+]
+keywords = ["domain", "dns", "whois", "availability", "checker", "cli"]
+classifiers = [
+    "Development Status :: 3 - Alpha",
+    "Intended Audience :: Developers",
+    "Topic :: Internet :: Name Service (DNS)",
+    "License :: OSI Approved :: MIT License",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.7",
+    "Programming Language :: Python :: 3.8",
+    "Programming Language :: Python :: 3.9",
+    "Programming Language :: Python :: 3.10",
+    "Programming Language :: Python :: 3.11",
+]
+dependencies = [
+    "dnspython>=2.0.0",
+    "python-whois>=0.7.3",
+]
+
+[project.urls]
+"Homepage" = "https://github.com/Shayan-Zavvarei/Domain-Checker"
+"Bug Tracker" = "https://github.com/Shayan-Zavvarei/Domain-Checker/issues"
+
+[project.scripts]
+domain-checker = "domain_checker.cli:main"
+
+[tool.setuptools]
+packages = ["domain_checker"]
