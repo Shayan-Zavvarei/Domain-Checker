@@ -1,5 +1,10 @@
 # Domain Checker
 
+![Python Version](https://img.shields.io/badge/python-3.7%2B-blue)
+![License](https://img.shields.io/badge/license-MIT-green)
+![GitHub Release](https://img.shields.io/github/v/release/Shayan-Zavvarei/Domain-Checker)
+![GitHub Stars](https://img.shields.io/github/stars/Shayan-Zavvarei/Domain-Checker?style=social)
+
 A fast and reliable command-line tool for checking domain name availability using combined DNS and WHOIS verification methods.
 
 ## Table of Contents
